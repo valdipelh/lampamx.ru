@@ -1,5 +1,7 @@
 # Lampa - Multilingual Website
 
+![lampamx pic](public/lampamx.png)
+
 A modern, multilingual website for the Lampa media center application and its plugins.
 
 ## 🌐 Live Website
