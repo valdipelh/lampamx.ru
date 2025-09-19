@@ -1,0 +1,108 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import { t } from '../../utils/i18n';
+
+const locale = 'uz';
+
+const features = [
+  {
+    icon: '🧩',
+    key: 'plugin_system',
+    title: t(locale, 'home.features.plugin_system.title'),
+    description: t(locale, 'home.features.plugin_system.description')
+  },
+  {
+    icon: '📱',
+    key: 'cross_platform', 
+    title: t(locale, 'home.features.cross_platform.title'),
+    description: t(locale, 'home.features.cross_platform.description')
+  },
+  {
+    icon: '✨',
+    key: 'modern_ui',
+    title: t(locale, 'home.features.modern_ui.title'),
+    description: t(locale, 'home.features.modern_ui.description')
+  },
+  {
+    icon: '💻',
+    key: 'open_source',
+    title: t(locale, 'home.features.open_source.title'),
+    description: t(locale, 'home.features.open_source.description')
+  }
+];
+---
+
+<Layout>
+  <!-- Hero Section -->
+  <section class="bg-gradient-to-br from-primary-50 to-accent-50 py-20 px-4">
+    <div class="max-w-7xl mx-auto text-center">
+      <h1 class="text-5xl md:text-7xl font-bold text-gray-900 mb-6">
+        {t(locale, 'home.hero.title')}
+      </h1>
+      <p class="text-xl md:text-2xl text-gray-600 mb-4 font-medium">
+        {t(locale, 'home.hero.subtitle')}
+      </p>
+      <p class="text-lg text-gray-700 mb-12 max-w-3xl mx-auto leading-relaxed">
+        {t(locale, 'home.hero.description')}
+      </p>
+      
+      <div class="flex flex-col sm:flex-row gap-4 justify-center items-center">
+        <a 
+          href="https://github.com/and7ey/lampa/releases"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="bg-primary-600 text-white px-8 py-4 rounded-lg font-semibold hover:bg-primary-700 transition-all duration-200 transform hover:scale-105 shadow-lg hover:shadow-xl"
+        >
+          {t(locale, 'home.hero.install')}
+        </a>
+        <a 
+          href="/uz/docs/"
+          class="border-2 border-primary-600 text-primary-600 px-8 py-4 rounded-lg font-semibold hover:bg-primary-600 hover:text-white transition-all duration-200"
+        >
+          {t(locale, 'home.hero.learn_more')}
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features Section -->
+  <section class="py-20 px-4 bg-white">
+    <div class="max-w-7xl mx-auto">
+      <h2 class="text-4xl font-bold text-center text-gray-900 mb-16">
+        {t(locale, 'home.features.title')}
+      </h2>
+      
+      <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+        {features.map(feature => (
+          <div class="text-center p-6 rounded-xl hover:shadow-lg transition-all duration-300 hover:transform hover:scale-105 border border-gray-100">
+            <div class="text-6xl mb-4">{feature.icon}</div>
+            <h3 class="text-xl font-semibold text-gray-900 mb-3">
+              {feature.title}
+            </h3>
+            <p class="text-gray-600 leading-relaxed">
+              {feature.description}
+            </p>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Section -->
+  <section class="py-20 px-4 bg-gradient-to-r from-primary-600 to-primary-800">
+    <div class="max-w-4xl mx-auto text-center text-white">
+      <h2 class="text-4xl font-bold mb-6">
+        {t(locale, 'home.hero.title')}
+      </h2>
+      <p class="text-xl mb-8 opacity-90">
+        {t(locale, 'home.hero.subtitle')}
+      </p>
+      <a 
+        href="/uz/plugins/"
+        class="bg-white text-primary-600 px-8 py-4 rounded-lg font-semibold hover:bg-gray-100 transition-all duration-200 transform hover:scale-105 shadow-lg inline-block"
+      >
+        {t(locale, 'nav.plugins')}
+      </a>
+    </div>
+  </section>
+</Layout>

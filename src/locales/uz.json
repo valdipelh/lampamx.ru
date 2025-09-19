@@ -1,0 +1,165 @@
+{
+  "site": {
+    "title": "Lampa - Yangi avlod mediamarkazi",
+    "description": "Filmlar va seriallarni ko'rish uchun plaginlarni qo'llab-quvvatlaydigan zamonaviy mediamarkaz",
+    "keywords": "mediamarkaz, filmlar, seriallar, plaginlar, Lampa"
+  },
+  "nav": {
+    "home": "Bosh sahifa",
+    "plugins": "Plaginlar",
+    "docs": "Hujjatlar",
+    "contacts": "Aloqa"
+  },
+  "home": {
+    "hero": {
+      "title": "Lampa",
+      "subtitle": "Yangi avlod mediamarkazi",
+      "description": "Ko'plab plaginlar va kontent manbalarini qo'llab-quvvatlaydigan filmlar va seriallarni ko'rish uchun zamonaviy ilova.",
+      "install": "O'rnatish",
+      "learn_more": "Batafsil"
+    },
+    "features": {
+      "title": "Imkoniyatlar",
+      "plugin_system": {
+        "title": "Plugin tizimi",
+        "description": "Turli plaginlar yordamida funksionallikni kengaytiring"
+      },
+      "cross_platform": {
+        "title": "Ko'p platformali",
+        "description": "Android TV, veb-brauzerlar va boshqa qurilmalarda ishlaydi"
+      },
+      "modern_ui": {
+        "title": "Zamonaviy interfeys",
+        "description": "Qulay foydalanish uchun intuitiv va chiroyli dizayn"
+      },
+      "open_source": {
+        "title": "Ochiq kod",
+        "description": "Shaffof rivojlanish va loyihada ishtirok etish imkoniyati"
+      }
+    }
+  },
+  "plugins": {
+    "title": "Lampa uchun plaginlar",
+    "description": "Qo'shimcha plaginlar yordamida Lampa imkoniyatlarini kengaytiring",
+    "kinopoisk": {
+      "title": "Kinopoisk",
+      "description": "Lampa ilovasiga Kinopoiskdagi \"Ko'raman\" papkasidan filmlar ro'yxatini qo'shadi.",
+      "url": "https://and7ey.github.io/lampa/kinopoisk.js",
+      "features": [
+        "\"Ko'raman\" ro'yxatidan filmlarni yuklash",
+        "Yandex ID orqali avtorizatsiya",
+        "Ro'yxatni avtomatik yangilash",
+        "Kinopoisk ID bo'yicha TMDB da filmlarni qidirish"
+      ],
+      "limitations": [
+        "Faqat birinchi 50 ta film yuklanadi",
+        "Hali chiqmagan filmlar o'chiriladi",
+        "Boshqa film ro'yxatlari qo'llab-quvvatlanmaydi"
+      ]
+    },
+    "kinopoisk_rating": {
+      "title": "Kinopoisk Reytinglari",
+      "description": "Lampada Kinopoiskdagi filmlaringizga bergan baholaringizni ko'rsatadi. Lampa orqali Kinopoiskda filmlarni baholash imkonini beradi.",
+      "url": "https://and7ey.github.io/lampa/kinopoisk_rating.js",
+      "features": [
+        "Filmlaringizga bergan baholaringizni ko'rsatish",
+        "Lampa orqali filmlarni baholash imkoniyati",
+        "Film haqida qiziqarli faktlarni ko'rsatish",
+        "Kinopoiskdan film treylerlari",
+        "Lampa reaktsiyalarida baholarni takrorlash"
+      ],
+      "note": "Avtorizatsiya uchun \"Kinopoisk\" plaginini o'rnatish kerak"
+    },
+    "synology_dlna": {
+      "title": "Synology DLNA",
+      "description": "Lampa ilovasiga Synology NAS da ishga tushirilgan DLNA serveridan fayllarni (video va foto) ko'rish imkoniyatini qo'shadi.",
+      "url": "https://and7ey.github.io/lampa/synology_dlna.js",
+      "features": [
+        "DLNA serveridan video va foto ko'rish",
+        "Synology ning eski versiyalari uchun proksi qo'llab-quvvatlash",
+        "Lampac proksi bilan moslashuvchanlik"
+      ]
+    },
+    "synology_nas": {
+      "title": "Balancer (manba) Synology NAS",
+      "description": "Synology NAS dan DLNA serverni Lampa ilovasiga balancer (video manbai) sifatida qo'shadi.",
+      "url": "https://and7ey.github.io/lampa/synology_nas.js",
+      "features": [
+        "NAS ni video manbai sifatida foydalanish",
+        "Nom va transliteratsiya bo'yicha qidirish",
+        "10 tagacha qidiruv natijalarini qo'llab-quvvatlash"
+      ]
+    },
+    "head_filter": {
+      "title": "Sarlavha sozlamalari",
+      "description": "Lampa ilovasining sarlavhasidagi elementlarni yashirish imkoniyatini qo'shadi.",
+      "url": "https://and7ey.github.io/lampa/head_filter.js",
+      "features": [
+        "Interfeys elementlarini yashirish",
+        "Lampa menyusi orqali sozlash",
+        "Interfeys shaxsiylashtirish"
+      ]
+    },
+    "stats": {
+      "title": "Statistika",
+      "description": "Lampa ilovasida filmlarni ko'rish statistikasini yuritish imkoniyatini qo'shadi.",
+      "url": "https://and7ey.github.io/lampa/stats.js",
+      "features": [
+        "Ko'rish statistikasini yuritish",
+        "Shaxsiy ma'lumotlar bilan yil yakunlari",
+        "Ko'rish vaqtini hisobga olish",
+        "Bir nechta qurilmalarni qo'llab-quvvatlash"
+      ],
+      "note": "Yil yakunlari 14 dekabrdan 15 yanvargacha mavjud"
+    },
+    "install": "O'rnatish",
+    "installation_steps": {
+      "title": "Plaginlarni o'rnatish",
+      "steps": [
+        "Lampa ilovasini oching",
+        "Sozlamalar - Kengaytmalar bo'limiga o'ting",
+        "\"Plugin qo'shish\" ni tanlang",
+        "Plugin manzilini ko'rsating",
+        "Sozlash uchun ko'rsatmalarga amal qiling"
+      ]
+    }
+  },
+  "docs": {
+    "title": "Hujjatlar",
+    "description": "Lampa o'rnatish va foydalanish bo'yicha qo'llanma",
+    "installation": {
+      "title": "O'rnatish",
+      "content": "1. Ilovaning so'nggi versiyasini yuklab oling\n2. Qurilmangizga o'rnating\n3. Ishga tushiring va dastlabki sozlashni bajaring"
+    },
+    "plugins_install": {
+      "title": "Plaginlarni o'rnatish",
+      "content": "1. Ilovadagi sozlamalarni oching\n2. 'Plaginlar' bo'limiga o'ting\n3. Kerakli pluginni tanlang va 'O'rnatish' tugmasini bosing"
+    },
+    "configuration": {
+      "title": "Sozlash",
+      "content": "1. Kontent manbalarini sozlang\n2. Afzal tilni tanlang\n3. Ijro sifatini sozlang"
+    }
+  },
+  "contacts": {
+    "title": "Aloqa",
+    "description": "Biz bilan bog'laning yoki muammo haqida xabar bering",
+    "github": "GitHub repositoriyasi",
+    "feedback": "Fikr-mulohaza",
+    "name": "Ism",
+    "email": "Email",
+    "message": "Xabar",
+    "send": "Yuborish",
+    "success": "Xabar yuborildi!",
+    "error": "Xabar yuborishda xatolik"
+  },
+  "footer": {
+    "copyright": "© 2025 Lampa. Barcha huquqlar himoyalangan.",
+    "github": "GitHub"
+  },
+  "languages": {
+    "ru": "Русский",
+    "ua": "Українська", 
+    "kz": "Қазақша",
+    "uz": "O'zbekcha"
+  }
+}

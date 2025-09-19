@@ -1,0 +1,222 @@
+---
+import Layout from '../../../layouts/Layout.astro';
+import { t } from '../../../utils/i18n';
+
+const locale = 'kz';
+
+const plugins = [
+  {
+    key: 'kinopoisk',
+    title: t(locale, 'plugins.kinopoisk.title'),
+    description: t(locale, 'plugins.kinopoisk.description'),
+    url: t(locale, 'plugins.kinopoisk.url'),
+    icon: '🎬',
+    color: 'from-orange-400 to-red-500',
+    features: t(locale, 'plugins.kinopoisk.features'),
+    limitations: t(locale, 'plugins.kinopoisk.limitations')
+  },
+  {
+    key: 'kinopoisk_rating',
+    title: t(locale, 'plugins.kinopoisk_rating.title'),
+    description: t(locale, 'plugins.kinopoisk_rating.description'),
+    url: t(locale, 'plugins.kinopoisk_rating.url'),
+    icon: '⭐',
+    color: 'from-yellow-400 to-orange-500',
+    features: t(locale, 'plugins.kinopoisk_rating.features'),
+    note: t(locale, 'plugins.kinopoisk_rating.note')
+  },
+  {
+    key: 'synology_dlna',
+    title: t(locale, 'plugins.synology_dlna.title'),
+    description: t(locale, 'plugins.synology_dlna.description'),
+    url: t(locale, 'plugins.synology_dlna.url'),
+    icon: '📺',
+    color: 'from-blue-400 to-blue-600',
+    features: t(locale, 'plugins.synology_dlna.features')
+  },
+  {
+    key: 'synology_nas',
+    title: t(locale, 'plugins.synology_nas.title'),
+    description: t(locale, 'plugins.synology_nas.description'),
+    url: t(locale, 'plugins.synology_nas.url'),
+    icon: '💾',
+    color: 'from-purple-400 to-purple-600',
+    features: t(locale, 'plugins.synology_nas.features')
+  },
+  {
+    key: 'head_filter',
+    title: t(locale, 'plugins.head_filter.title'),
+    description: t(locale, 'plugins.head_filter.description'),
+    url: t(locale, 'plugins.head_filter.url'),
+    icon: '🎨',
+    color: 'from-pink-400 to-pink-600',
+    features: t(locale, 'plugins.head_filter.features')
+  },
+  {
+    key: 'stats',
+    title: t(locale, 'plugins.stats.title'),
+    description: t(locale, 'plugins.stats.description'),
+    url: t(locale, 'plugins.stats.url'),
+    icon: '📊',
+    color: 'from-green-400 to-green-600',
+    features: t(locale, 'plugins.stats.features'),
+    note: t(locale, 'plugins.stats.note')
+  }
+];
+
+const installationSteps = t(locale, 'plugins.installation_steps.steps');
+---
+
+<Layout 
+  title={`${t(locale, 'plugins.title')} - Lampa`}
+  description={t(locale, 'plugins.description')}
+>
+  <section class="py-20 px-4 bg-gradient-to-br from-primary-50 to-accent-50">
+    <div class="max-w-7xl mx-auto">
+      <div class="text-center mb-16">
+        <h1 class="text-5xl font-bold text-gray-900 mb-6">
+          {t(locale, 'plugins.title')}
+        </h1>
+        <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+          {t(locale, 'plugins.description')}
+        </p>
+      </div>
+
+      <!-- Installation Instructions -->
+      <div class="bg-white rounded-2xl shadow-lg p-8 mb-12">
+        <h2 class="text-2xl font-bold text-gray-900 mb-6 flex items-center">
+          <span class="text-3xl mr-3">📋</span>
+          {t(locale, 'plugins.installation_steps.title')}
+        </h2>
+        <div class="grid md:grid-cols-5 gap-4">
+          {installationSteps.map((step, index) => (
+            <div class="text-center">
+              <div class="bg-primary-100 text-primary-600 w-8 h-8 rounded-full flex items-center justify-center font-bold mx-auto mb-3">
+                {index + 1}
+              </div>
+              <p class="text-sm text-gray-700">{step}</p>
+            </div>
+          ))}
+        </div>
+      </div>
+
+      <!-- Plugins Grid -->
+      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+        {plugins.map(plugin => (
+          <div class="bg-white rounded-2xl shadow-lg hover:shadow-xl transition-all duration-300 transform hover:scale-105 overflow-hidden">
+            <div class={`bg-gradient-to-r ${plugin.color} p-6 text-center`}>
+              <div class="text-6xl mb-2 filter drop-shadow-lg">
+                {plugin.icon}
+              </div>
+              <h3 class="text-2xl font-bold text-white">
+                {plugin.title}
+              </h3>
+            </div>
+            
+            <div class="p-6">
+              <p class="text-gray-600 mb-4 leading-relaxed">
+                {plugin.description}
+              </p>
+              
+              {plugin.features && (
+                <div class="mb-4">
+                  <h4 class="font-semibold text-gray-800 mb-2">Мүмкіндіктер:</h4>
+                  <ul class="text-sm text-gray-600 space-y-1">
+                    {plugin.features.map(feature => (
+                      <li class="flex items-start">
+                        <span class="text-green-500 mr-2">✓</span>
+                        {feature}
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              )}
+
+              {plugin.limitations && (
+                <div class="mb-4">
+                  <h4 class="font-semibold text-gray-800 mb-2">Шектеулер:</h4>
+                  <ul class="text-sm text-gray-600 space-y-1">
+                    {plugin.limitations.map(limitation => (
+                      <li class="flex items-start">
+                        <span class="text-orange-500 mr-2">!</span>
+                        {limitation}
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              )}
+
+              {plugin.note && (
+                <div class="mb-4 p-3 bg-yellow-50 border-l-4 border-yellow-400 rounded">
+                  <p class="text-sm text-yellow-800">
+                    <strong>Ескерту:</strong> {plugin.note}
+                  </p>
+                </div>
+              )}
+              
+              <div class="space-y-3">
+                <button 
+                  onclick={`navigator.clipboard.writeText('${plugin.url}')`}
+                  class="w-full bg-primary-600 text-white py-3 px-4 rounded-lg font-semibold hover:bg-primary-700 transition-colors duration-200"
+                >
+                  {t(locale, 'plugins.install')}
+                </button>
+                <div class="text-xs text-gray-500 break-all bg-gray-50 p-2 rounded">
+                  {plugin.url}
+                </div>
+              </div>
+            </div>
+          </div>
+        ))}
+      </div>
+
+      <!-- Additional Info -->
+      <div class="mt-16 bg-gray-50 rounded-2xl p-8">
+        <h2 class="text-2xl font-bold text-gray-900 mb-4 text-center">
+          Қосымша ақпарат
+        </h2>
+        <div class="grid md:grid-cols-2 gap-8">
+          <div>
+            <h3 class="font-semibold text-gray-800 mb-3">Кинопоиск авторизациясы</h3>
+            <ol class="text-sm text-gray-600 space-y-2">
+              <li>1. <a href="https://ya.ru/device" target="_blank" class="text-primary-600 hover:underline">ya.ru/device</a> сайтына өтіңіз</li>
+              <li>2. Лампа қосымшасынан кодты енгізіңіз</li>
+              <li>3. Фильмдер тізімінің жүктелуін күтіңіз</li>
+              <li>4. Лампаны қайта іске қосыңыз</li>
+            </ol>
+          </div>
+          <div>
+            <h3 class="font-semibold text-gray-800 mb-3">Synology баптаулары</h3>
+            <ul class="text-sm text-gray-600 space-y-2">
+              <li>• DLNA сервері: http://ip:50001</li>
+              <li>• Прокси: http://ip:9118/proxy</li>
+              <li>• init.conf файлында serverproxy қосыңыз</li>
+              <li>• Бейне қалтасын көрсетіңіз</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</Layout>
+
+<script>
+  // Copy to clipboard functionality
+  document.addEventListener('DOMContentLoaded', function() {
+    const buttons = document.querySelectorAll('button[onclick*="clipboard"]');
+    buttons.forEach(button => {
+      button.addEventListener('click', function() {
+        const originalText = this.textContent;
+        this.textContent = 'Көшірілді!';
+        this.classList.add('bg-green-600');
+        this.classList.remove('bg-primary-600');
+        
+        setTimeout(() => {
+          this.textContent = originalText;
+          this.classList.remove('bg-green-600');
+          this.classList.add('bg-primary-600');
+        }, 2000);
+      });
+    });
+  });
+</script>

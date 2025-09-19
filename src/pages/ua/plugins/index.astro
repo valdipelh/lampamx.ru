@@ -1,0 +1,73 @@
+---
+import Layout from '../../../layouts/Layout.astro';
+import { t } from '../../../utils/i18n';
+
+const locale = 'ua';
+
+const plugins = [
+  {
+    key: 'kinopoisk',
+    title: t(locale, 'plugins.kinopoisk.title'),
+    description: t(locale, 'plugins.kinopoisk.description'),
+    icon: '⭐',
+    color: 'from-yellow-400 to-orange-500'
+  },
+  {
+    key: 'synology',
+    title: t(locale, 'plugins.synology.title'),
+    description: t(locale, 'plugins.synology.description'),
+    icon: '💾',
+    color: 'from-blue-400 to-blue-600'
+  },
+  {
+    key: 'stats',
+    title: t(locale, 'plugins.stats.title'),
+    description: t(locale, 'plugins.stats.description'),
+    icon: '📊',
+    color: 'from-green-400 to-green-600'
+  }
+];
+---
+
+<Layout 
+  title={`${t(locale, 'plugins.title')} - Lampa`}
+  description={t(locale, 'plugins.description')}
+>
+  <section class="py-20 px-4 bg-gradient-to-br from-primary-50 to-accent-50">
+    <div class="max-w-7xl mx-auto">
+      <div class="text-center mb-16">
+        <h1 class="text-5xl font-bold text-gray-900 mb-6">
+          {t(locale, 'plugins.title')}
+        </h1>
+        <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+          {t(locale, 'plugins.description')}
+        </p>
+      </div>
+
+      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+        {plugins.map(plugin => (
+          <div class="bg-white rounded-2xl shadow-lg hover:shadow-xl transition-all duration-300 transform hover:scale-105 overflow-hidden">
+            <div class={`bg-gradient-to-r ${plugin.color} p-6 text-center`}>
+              <div class="text-6xl mb-2 filter drop-shadow-lg">
+                {plugin.icon}
+              </div>
+              <h3 class="text-2xl font-bold text-white">
+                {plugin.title}
+              </h3>
+            </div>
+            
+            <div class="p-6">
+              <p class="text-gray-600 mb-6 leading-relaxed">
+                {plugin.description}
+              </p>
+              
+              <button class="w-full bg-primary-600 text-white py-3 px-4 rounded-lg font-semibold hover:bg-primary-700 transition-colors duration-200">
+                {t(locale, 'plugins.install')}
+              </button>
+            </div>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+</Layout>
