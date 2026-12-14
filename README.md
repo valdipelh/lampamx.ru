@@ -6,7 +6,7 @@ A modern, multilingual website for the Lampa media center application and its pl
 
 ## 🌐 Live Website
 
-Visit: [https://lampamx.ru](https://lampamx.ru)
+Visit: [https://lampamx.com](https://lampamx.com)
 
 ## 🚀 Features
 
